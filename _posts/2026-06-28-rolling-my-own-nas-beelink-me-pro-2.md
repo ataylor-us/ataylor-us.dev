@@ -45,6 +45,12 @@ The installation itself took the second half of a Saturday, and was fairly strai
 
 The machine's hardware speaker beeps, **every time** it starts up. It beeps during terminal commands or hardware events, but that is [relatively](https://wiki.archlinux.org/title/PC_speaker#Disabling_the_PC_speaker) straightforward to disable. Minor annoyance, not a deal breaker. A bit surprising it doesn't seem to have a toggle in the BIOS, as far as I can tell.
 
+#### Update (2026-07-02):
+
+After checking the [Beelink forums](https://bbs.bee-link.com/d/11318-me-pro-nas-n150-how-to-disable-startup-beep-sound) again, it looks like there's now a BIOS update specifically for this. I flashed it and can confirm that it now exposes a "Beep function" toggle in the Boot section of the BIOS menu. I used the file found [here](https://dr.bee-link.cn/?dir=uploads%2FME-PRO%2FBIOS%2FME-PRO-MPL12T002_20260112_12G-only-for-12GB-RAM-disable-beep-sound) for my model.
+
+![BIOS Beep function toggle](06-bios-beep-toggle.jpg)
+
 ### Remote LUKS Unlock
 
 This one may not exactly be device-specific, but I had a hard time getting [mkinitcpio-dropbear](https://archlinux.org/packages/extra/any/mkinitcpio-dropbear/) set up, which is what I used to unlock my disks remotely with LUKS.
