@@ -9,8 +9,6 @@ image:
   alt: "Pulse Eight USB-CEC adapter"
 ---
 
-## Automation Situation
-
 I've got my [gaming PC](https://github.com/ataylor-us/gamepc-infra) connected to my living room TV. I don't play a ton of video games nowadays, but it's nice to have, and I like to be able to get it going as soon as the urge hits. I use [Playnite](https://playnite.link/) to navigate my game library which has that classic "10 foot interface" that makes navigating a breeze.
 
 Of course, I want to ~~over-complicate~~ automate as much of this as possible!
@@ -21,7 +19,7 @@ Something about running a quick command in your terminal and hearing your comput
 
 Anyway, no issues there.
 
-### Problem?
+## Automation Problem?
 
 So if I can power on my PC from my couch, then what's the problem?
 
